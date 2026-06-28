@@ -3,3 +3,4 @@
 .terraform/
 *.zip
 __pycache__/
+terraform.tfvars

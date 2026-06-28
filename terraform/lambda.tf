@@ -11,4 +11,5 @@ resource "aws_lambda_function" "garbage_collector" {
   handler          = "main.lambda_handler"
   runtime          = "python3.12"
   source_code_hash = data.archive_file.garbage_collector_zip.output_base64sha256
+
 }
